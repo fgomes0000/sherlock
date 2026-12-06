@@ -1,9 +1,10 @@
-APClips
 Airliners
 AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+BabyRu
+Blogger
 Chatujme.cz
 Codolio
 Cracked Forum
@@ -11,6 +12,7 @@ DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
+HackerRank
 Hashnode
 Hubski
 Instapaper
