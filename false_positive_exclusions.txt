@@ -17,8 +17,8 @@ Instapaper
 Kongregate
 LinkedIn
 Linktree
-LushStories
 Memrise
+Minecraft
 ObservableHQ
 Odysee
 PCGamer
@@ -32,6 +32,7 @@ SlideShare
 Spotify
 Trakt
 TryHackMe
+Velog
 Velomania
 Vero
 Wikipedia
@@ -44,4 +45,5 @@ igromania
 interpals
 mercadolivre
 opennet
+phpRU
 social.tchncs.de
